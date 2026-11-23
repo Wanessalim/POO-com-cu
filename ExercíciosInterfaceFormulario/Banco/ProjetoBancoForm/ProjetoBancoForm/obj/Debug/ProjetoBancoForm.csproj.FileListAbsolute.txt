@@ -1,0 +1,10 @@
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.csproj.AssemblyReference.cache
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.Fr_CriarConta.resources
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.Properties.Resources.resources
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.csproj.GenerateResource.cache
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.csproj.CoreCompileInputs.cache
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\bin\Debug\ProjetoBancoForm.exe.config
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\bin\Debug\ProjetoBancoForm.exe
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\bin\Debug\ProjetoBancoForm.pdb
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.exe
+C:\Users\Camila\Documents\programação\cu\ExercíciosInterfaceFormulario\Banco\ProjetoBancoForm\ProjetoBancoForm\obj\Debug\ProjetoBancoForm.pdb
