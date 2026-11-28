@@ -1,0 +1,14 @@
+----Estacionamento----
+Classe Estacionamento - Lista de veículos(Adiciona, remove etc...)
+campo saldo (acumulo dos veículos bêm protegidinho) - não têm set, usar métodos pra isso.
+
+Classe veiculo 
+atributo: placa, minutosestacionados
+metodo: calcula valor
+
+sub: 
+carro - valor fixo por hora
+moto - cobra valor com desconto (50% do valor do carro)
+caminhão - valor com base maior(eixo - só o cminhão têm)
+
+Regra: nenhum valor de veículo pode ser negativo - Exeptions.

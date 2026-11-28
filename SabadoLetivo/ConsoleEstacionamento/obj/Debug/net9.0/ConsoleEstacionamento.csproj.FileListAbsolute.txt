@@ -1,0 +1,14 @@
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\bin\Debug\net9.0\ConsoleEstacionamento.exe
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\bin\Debug\net9.0\ConsoleEstacionamento.deps.json
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\bin\Debug\net9.0\ConsoleEstacionamento.runtimeconfig.json
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\bin\Debug\net9.0\ConsoleEstacionamento.dll
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\bin\Debug\net9.0\ConsoleEstacionamento.pdb
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.GeneratedMSBuildEditorConfig.editorconfig
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.AssemblyInfoInputs.cache
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.AssemblyInfo.cs
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.csproj.CoreCompileInputs.cache
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.dll
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\refint\ConsoleEstacionamento.dll
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.pdb
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ConsoleEstacionamento.genruntimeconfig.cache
+D:\NessinhaPOO\SabadoLetivo\ConsoleEstacionamento\obj\Debug\net9.0\ref\ConsoleEstacionamento.dll
